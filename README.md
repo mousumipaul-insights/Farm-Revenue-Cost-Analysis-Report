@@ -134,7 +134,3 @@ jupyter notebook notebooks/
 
 ---
 
-## 📬 Contact
-
-**Mousumi Paul**  
-GitHub: [@mousumi-paul](https://github.com/mousumi-paul)
